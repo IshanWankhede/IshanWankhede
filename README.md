@@ -120,103 +120,87 @@ ishan = {
 </div>
 
 <p align="center"><img src="assets/featured.svg" width="100%" alt="Featured projects" /></p>
-
-| Project | What it does | Built with |
-|---|---|---|
-| **[VOXORA](https://github.com/IshanWankhede/VOXORA)** | Talk to your documents through multilingual AI voice conversations. | JavaScript, LiveKit, RAG |
-| **[CampusGPT](https://github.com/IshanWankhede/CampusGPT)** | An AI-powered campus ERP with a grounded assistant. | Python, full stack |
-| **[Eagle-Eye](https://github.com/IshanWankhede/Eagle-Eye)** | AI vision that checks cabinets against drawings and lists, then gives a QC verdict. | Python, Computer Vision |
-| **[KrishiCycle-AI](https://github.com/IshanWankhede/KrishiCycle-AI)** | From crop choice to farm-waste bio-fertilizer, in Hindi, Marathi and English. | TypeScript |
-| **[BidVerify-AI](https://github.com/IshanWankhede/BidVerify-AI)** | AI-powered bid compliance verification. | TypeScript |
-| **[PlaceTrack](https://github.com/IshanWankhede/PlaceTrack)** | Placements tracked end to end with automated eligibility checks. | React, FastAPI, PostgreSQL |
-| **[VanMitra-Government-Portal](https://github.com/IshanWankhede/VanMitra-Government-Portal)** | Review and approve Forest Rights Act community claims online. | React, FastAPI, MongoDB, Docker |
-| **[Nexus-OS](https://github.com/IshanWankhede/Nexus-OS)** | A bootable 32-bit x86 educational OS, built from the kernel up (early stage). | C, x86 Assembly |
+<p align="center">
+<a href="https://github.com/IshanWankhede/VOXORA"><img src="assets/c_01.svg" width="49%" alt="VOXORA: Talk to your documents through multilingual AI voice conversations." /></a>
+<a href="https://github.com/IshanWankhede/CampusGPT"><img src="assets/c_02.svg" width="49%" alt="CampusGPT: An AI-powered campus ERP with a grounded assistant." /></a>
+<a href="https://github.com/IshanWankhede/Eagle-Eye"><img src="assets/c_03.svg" width="49%" alt="Eagle-Eye: AI vision that checks cabinets against drawings and lists, then gives a QC verdict." /></a>
+<a href="https://github.com/IshanWankhede/KrishiCycle-AI"><img src="assets/c_04.svg" width="49%" alt="KrishiCycle-AI: From crop choice to farm-waste bio-fertilizer, in Hindi, Marathi and English." /></a>
+<a href="https://github.com/IshanWankhede/BidVerify-AI"><img src="assets/c_05.svg" width="49%" alt="BidVerify-AI: AI-powered bid compliance verification." /></a>
+<a href="https://github.com/IshanWankhede/PlaceTrack"><img src="assets/c_06.svg" width="49%" alt="PlaceTrack: Placements tracked end to end with automated eligibility checks." /></a>
+<a href="https://github.com/IshanWankhede/VanMitra-Government-Portal"><img src="assets/c_07.svg" width="49%" alt="VanMitra-Government-Portal: Review and approve Forest Rights Act community claims online." /></a>
+<a href="https://github.com/IshanWankhede/Nexus-OS"><img src="assets/c_08.svg" width="49%" alt="Nexus-OS: A bootable 32-bit x86 educational OS, built from the kernel up (early stage)." /></a>
+</p>
 
 <p align="center"><img src="assets/all.svg" width="100%" alt="All repositories" /></p>
 
 <details>
 <summary><b>AI, ML and data (7)</b></summary>
-<br>
-
-| Repository | Tagline |
-|---|---|
-| [EduLens](https://github.com/IshanWankhede/EduLens) | Statistics that explore what relates to student performance |
-| [Face-Recognition-Attendence-System](https://github.com/IshanWankhede/Face-Recognition-Attendence-System) | Attendance marked by face recognition |
-| [Cotton-Leaf-Disease-Pridiction-Model](https://github.com/IshanWankhede/Cotton-Leaf-Disease-Pridiction-Model) | Predicts disease from cotton leaves |
-| [Hand-Tracking-Using-Mediapipe-with-Ardiuno](https://github.com/IshanWankhede/Hand-Tracking-Using-Mediapipe-with-Ardiuno) | Hand tracking with MediaPipe and Arduino |
-| [Color-Detection-Using-Python](https://github.com/IshanWankhede/Color-Detection-Using-Python) | Color detection with OpenCV |
-| [OpenCv-Learing](https://github.com/IshanWankhede/OpenCv-Learing) | Object detection practice with OpenCV |
-| [Prototype-Asha-Ai](https://github.com/IshanWankhede/Prototype-Asha-Ai) | Prototype for Asha AI |
-
+<p align="center">
+<a href="https://github.com/IshanWankhede/EduLens"><img src="assets/c_09.svg" width="49%" alt="EduLens: Statistics that explore what relates to student performance" /></a>
+<a href="https://github.com/IshanWankhede/Face-Recognition-Attendence-System"><img src="assets/c_10.svg" width="49%" alt="Face-Recognition-Attendence-System: Attendance marked by face recognition" /></a>
+<a href="https://github.com/IshanWankhede/Cotton-Leaf-Disease-Pridiction-Model"><img src="assets/c_11.svg" width="49%" alt="Cotton-Leaf-Disease-Pridiction-Model: Predicts disease from cotton leaves" /></a>
+<a href="https://github.com/IshanWankhede/Hand-Tracking-Using-Mediapipe-with-Ardiuno"><img src="assets/c_12.svg" width="49%" alt="Hand-Tracking-Using-Mediapipe-with-Ardiuno: Hand tracking with MediaPipe and Arduino" /></a>
+<a href="https://github.com/IshanWankhede/Color-Detection-Using-Python"><img src="assets/c_13.svg" width="49%" alt="Color-Detection-Using-Python: Color detection with OpenCV" /></a>
+<a href="https://github.com/IshanWankhede/OpenCv-Learing"><img src="assets/c_14.svg" width="49%" alt="OpenCv-Learing: Object detection practice with OpenCV" /></a>
+<a href="https://github.com/IshanWankhede/Prototype-Asha-Ai"><img src="assets/c_15.svg" width="49%" alt="Prototype-Asha-Ai: Prototype for Asha AI" /></a>
+</p>
 </details>
 
 <details>
 <summary><b>Apps and platforms (6)</b></summary>
-<br>
-
-| Repository | Tagline |
-|---|---|
-| [EcomFlow](https://github.com/IshanWankhede/EcomFlow) | E-commerce management system in Java |
-| [StudentOS-AI](https://github.com/IshanWankhede/StudentOS-AI) | AI productivity platform for students |
-| [VanMitra-AI](https://github.com/IshanWankhede/VanMitra-AI) | Forest Rights Act claim tracking platform (fork) |
-| [PlanHub](https://github.com/IshanWankhede/PlanHub) | Planning project, just started |
-| [JWT-Autentication](https://github.com/IshanWankhede/JWT-Autentication) | Login and auth with JSON Web Tokens |
-| [Basic_Notes_App](https://github.com/IshanWankhede/Basic_Notes_App) | Notes app in React |
-
+<p align="center">
+<a href="https://github.com/IshanWankhede/EcomFlow"><img src="assets/c_16.svg" width="49%" alt="EcomFlow: E-commerce management system in Java" /></a>
+<a href="https://github.com/IshanWankhede/StudentOS-AI"><img src="assets/c_17.svg" width="49%" alt="StudentOS-AI: AI productivity platform for students" /></a>
+<a href="https://github.com/IshanWankhede/VanMitra-AI"><img src="assets/c_18.svg" width="49%" alt="VanMitra-AI: Forest Rights Act claim tracking platform (fork)" /></a>
+<a href="https://github.com/IshanWankhede/PlanHub"><img src="assets/c_19.svg" width="49%" alt="PlanHub: Planning project, just started" /></a>
+<a href="https://github.com/IshanWankhede/JWT-Autentication"><img src="assets/c_20.svg" width="49%" alt="JWT-Autentication: Login and auth with JSON Web Tokens" /></a>
+<a href="https://github.com/IshanWankhede/Basic_Notes_App"><img src="assets/c_21.svg" width="49%" alt="Basic_Notes_App: Notes app in React" /></a>
+</p>
 </details>
 
 <details>
 <summary><b>Web, animation and UI (14)</b></summary>
-<br>
-
-| Repository | Tagline |
-|---|---|
-| [3D_Dog_Wepage_React](https://github.com/IshanWankhede/3D_Dog_Wepage_React) | 3D dog webpage in React |
-| [Sprite-Webpage--GSAP](https://github.com/IshanWankhede/Sprite-Webpage--GSAP) | Animated page with GSAP and Tilt.js |
-| [Watch-Animation-](https://github.com/IshanWankhede/Watch-Animation-) | Watch animation page |
-| [Cool-Analog-Watch](https://github.com/IshanWankhede/Cool-Analog-Watch) | Analog clock in vanilla JS |
-| [Cool-Card-Effect-using-Tilt.js](https://github.com/IshanWankhede/Cool-Card-Effect-using-Tilt.js) | 3D tilt card effect |
-| [Netflix-Webpage-Clone-](https://github.com/IshanWankhede/Netflix-Webpage-Clone-) | Netflix landing page clone |
-| [Card-Slider](https://github.com/IshanWankhede/Card-Slider) | Swipeable cards with Swiper.js |
-| [Simple-Popup-Modal-](https://github.com/IshanWankhede/Simple-Popup-Modal-) | Clean popup modal |
-| [Digital-Clock-using-Js](https://github.com/IshanWankhede/Digital-Clock-using-Js) | Live digital clock |
-| [User-Form-Card-Creator](https://github.com/IshanWankhede/User-Form-Card-Creator) | Turns form input into profile cards |
-| [Text-to-Speech-Convertor](https://github.com/IshanWankhede/Text-to-Speech-Convertor) | Reads your text aloud |
-| [Currency-Convertor-](https://github.com/IshanWankhede/Currency-Convertor-) | Currency conversion with live API data |
-| [Diwali](https://github.com/IshanWankhede/Diwali) | Diwali-themed webpage |
-| [ThirtySixStudio_Demo](https://github.com/IshanWankhede/ThirtySixStudio_Demo) | Demo repo, content coming soon |
-
+<p align="center">
+<a href="https://github.com/IshanWankhede/3D_Dog_Wepage_React"><img src="assets/c_22.svg" width="49%" alt="3D_Dog_Wepage_React: 3D dog webpage in React" /></a>
+<a href="https://github.com/IshanWankhede/Sprite-Webpage--GSAP"><img src="assets/c_23.svg" width="49%" alt="Sprite-Webpage--GSAP: Animated page with GSAP and Tilt.js" /></a>
+<a href="https://github.com/IshanWankhede/Watch-Animation-"><img src="assets/c_24.svg" width="49%" alt="Watch-Animation-: Watch animation page" /></a>
+<a href="https://github.com/IshanWankhede/Cool-Analog-Watch"><img src="assets/c_25.svg" width="49%" alt="Cool-Analog-Watch: Analog clock in vanilla JS" /></a>
+<a href="https://github.com/IshanWankhede/Cool-Card-Effect-using-Tilt.js"><img src="assets/c_26.svg" width="49%" alt="Cool-Card-Effect-using-Tilt.js: 3D tilt card effect" /></a>
+<a href="https://github.com/IshanWankhede/Netflix-Webpage-Clone-"><img src="assets/c_27.svg" width="49%" alt="Netflix-Webpage-Clone-: Netflix landing page clone" /></a>
+<a href="https://github.com/IshanWankhede/Card-Slider"><img src="assets/c_28.svg" width="49%" alt="Card-Slider: Swipeable cards with Swiper.js" /></a>
+<a href="https://github.com/IshanWankhede/Simple-Popup-Modal-"><img src="assets/c_29.svg" width="49%" alt="Simple-Popup-Modal-: Clean popup modal" /></a>
+<a href="https://github.com/IshanWankhede/Digital-Clock-using-Js"><img src="assets/c_30.svg" width="49%" alt="Digital-Clock-using-Js: Live digital clock" /></a>
+<a href="https://github.com/IshanWankhede/User-Form-Card-Creator"><img src="assets/c_31.svg" width="49%" alt="User-Form-Card-Creator: Turns form input into profile cards" /></a>
+<a href="https://github.com/IshanWankhede/Text-to-Speech-Convertor"><img src="assets/c_32.svg" width="49%" alt="Text-to-Speech-Convertor: Reads your text aloud" /></a>
+<a href="https://github.com/IshanWankhede/Currency-Convertor-"><img src="assets/c_33.svg" width="49%" alt="Currency-Convertor-: Currency conversion with live API data" /></a>
+<a href="https://github.com/IshanWankhede/Diwali"><img src="assets/c_34.svg" width="49%" alt="Diwali: Diwali-themed webpage" /></a>
+<a href="https://github.com/IshanWankhede/ThirtySixStudio_Demo"><img src="assets/c_35.svg" width="49%" alt="ThirtySixStudio_Demo: Demo repo, content coming soon" /></a>
+</p>
 </details>
 
 <details>
 <summary><b>Games (2)</b></summary>
-<br>
-
-| Repository | Tagline |
-|---|---|
-| [Tic-Tac-Toe-Game](https://github.com/IshanWankhede/Tic-Tac-Toe-Game) | The classic two-player grid game |
-| [Rock-Paper-Scissor-Game](https://github.com/IshanWankhede/Rock-Paper-Scissor-Game) | Rock, paper, scissors in the browser |
-
+<p align="center">
+<a href="https://github.com/IshanWankhede/Tic-Tac-Toe-Game"><img src="assets/c_36.svg" width="49%" alt="Tic-Tac-Toe-Game: The classic two-player grid game" /></a>
+<a href="https://github.com/IshanWankhede/Rock-Paper-Scissor-Game"><img src="assets/c_37.svg" width="49%" alt="Rock-Paper-Scissor-Game: Rock, paper, scissors in the browser" /></a>
+</p>
 </details>
 
 <details>
 <summary><b>Learning and practice (11)</b></summary>
-<br>
-
-| Repository | Tagline |
-|---|---|
-| [DSA_Leetcode_Practice](https://github.com/IshanWankhede/DSA_Leetcode_Practice) | LeetCode solutions for interview practice |
-| [C-Course-For-DSA](https://github.com/IshanWankhede/C-Course-For-DSA) | C++ foundations for DSA |
-| [STL_C-](https://github.com/IshanWankhede/STL_C-) | STL, trees and heap algorithms |
-| [Java-Course](https://github.com/IshanWankhede/Java-Course) | Java learning code |
-| [MongoDB-Notes](https://github.com/IshanWankhede/MongoDB-Notes) | MongoDB notes and examples |
-| [PostgreSQL_Notes](https://github.com/IshanWankhede/PostgreSQL_Notes) | PostgreSQL notes |
-| [NumPy_Tutorial](https://github.com/IshanWankhede/NumPy_Tutorial) | NumPy basics |
-| [Pandas_Python](https://github.com/IshanWankhede/Pandas_Python) | pandas for data handling |
-| [Matplotlib_Python](https://github.com/IshanWankhede/Matplotlib_Python) | Plotting with Matplotlib |
-| [Tkinter-Course](https://github.com/IshanWankhede/Tkinter-Course) | Desktop GUIs with Tkinter |
-| [Prop_Drilling-Baisc](https://github.com/IshanWankhede/Prop_Drilling-Baisc) | Understanding prop drilling in React |
-
+<p align="center">
+<a href="https://github.com/IshanWankhede/DSA_Leetcode_Practice"><img src="assets/c_38.svg" width="49%" alt="DSA_Leetcode_Practice: LeetCode solutions for interview practice" /></a>
+<a href="https://github.com/IshanWankhede/C-Course-For-DSA"><img src="assets/c_39.svg" width="49%" alt="C-Course-For-DSA: C++ foundations for DSA" /></a>
+<a href="https://github.com/IshanWankhede/STL_C-"><img src="assets/c_40.svg" width="49%" alt="STL_C-: STL, trees and heap algorithms" /></a>
+<a href="https://github.com/IshanWankhede/Java-Course"><img src="assets/c_41.svg" width="49%" alt="Java-Course: Java learning code" /></a>
+<a href="https://github.com/IshanWankhede/MongoDB-Notes"><img src="assets/c_42.svg" width="49%" alt="MongoDB-Notes: MongoDB notes and examples" /></a>
+<a href="https://github.com/IshanWankhede/PostgreSQL_Notes"><img src="assets/c_43.svg" width="49%" alt="PostgreSQL_Notes: PostgreSQL notes" /></a>
+<a href="https://github.com/IshanWankhede/NumPy_Tutorial"><img src="assets/c_44.svg" width="49%" alt="NumPy_Tutorial: NumPy basics" /></a>
+<a href="https://github.com/IshanWankhede/Pandas_Python"><img src="assets/c_45.svg" width="49%" alt="Pandas_Python: pandas for data handling" /></a>
+<a href="https://github.com/IshanWankhede/Matplotlib_Python"><img src="assets/c_46.svg" width="49%" alt="Matplotlib_Python: Plotting with Matplotlib" /></a>
+<a href="https://github.com/IshanWankhede/Tkinter-Course"><img src="assets/c_47.svg" width="49%" alt="Tkinter-Course: Desktop GUIs with Tkinter" /></a>
+<a href="https://github.com/IshanWankhede/Prop_Drilling-Baisc"><img src="assets/c_48.svg" width="49%" alt="Prop_Drilling-Baisc: Understanding prop drilling in React" /></a>
+</p>
 </details>
 
 <p align="center"><img src="assets/stats.svg" width="100%" alt="GitHub activity" /></p>
